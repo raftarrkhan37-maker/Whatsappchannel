@@ -1,903 +1,503 @@
 <!DOCTYPE html>
-<html lang="hi">
+<html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <meta name="theme-color" content="#07090b" />
-  <meta name="description" content="₹4999 Redeem Code demo landing page." />
-  <title>₹4999 Redeem Code</title>
-  <style>
-    :root {
-      --bg: #07090b;
-      --text: #f4f7fb;
-      --muted: #8b94a3;
-      --muted-2: #6b7380;
-      --green: #2ee57a;
-      --cyan: #3ce7d8;
-      --orange: #ff8a2b;
-      --red: #ff3d4a;
-      --purple: #8a5cff;
-      --safe-bottom: env(safe-area-inset-bottom, 0px);
-    }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GARENA PROXY SERVER</title>
 
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
-    html, body {
-      background: #07090b;
-      color: var(--text);
-      font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
-      overflow-x: hidden;
-    }
+body {
+  min-height: 100vh;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  color: white;
+  background:
+    radial-gradient(circle at top, #075bb2, transparent 45%),
+    linear-gradient(150deg, #020b20, #06366d, #020b20);
+  padding-bottom: 20px;
+}
 
-    body {
-      background:
-        radial-gradient(1000px 420px at 50% -80px, rgba(46, 229, 122, 0.07), transparent 55%),
-        #07090b;
-    }
+/* HEADER */
 
-    button { font-family: inherit; cursor: pointer; }
+header {
+  text-align: center;
+  padding: 22px 10px;
+  background: linear-gradient(120deg,#06336d,#087dcc,#06336d);
+  border-bottom: 2px solid #50dfff;
+  box-shadow: 0 5px 25px #008cff55;
+}
 
-    .page {
-      width: min(560px, 100%);
-      margin: 0 auto;
-      padding: 8px 14px calc(18px + var(--safe-bottom));
-    }
+header h1 {
+  font-size: 27px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  text-shadow: 0 0 15px #00cfff;
+}
 
-    .topbar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      padding: 10px 2px 10px;
-    }
+.container {
+  width: 100%;
+  max-width: 750px;
+  margin: auto;
+  padding: 18px;
+}
 
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 9px;
-      min-width: 0;
-    }
+/* VIDEO */
 
-    .dots { display: flex; gap: 5px; flex-shrink: 0; }
-    .dots span {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      display: block;
-    }
-    .dots span:nth-child(1) { background: #35e07a; box-shadow: 0 0 8px #35e07a; }
-    .dots span:nth-child(2) { background: #f0c12a; }
-    .dots span:nth-child(3) { background: #ff7a2b; }
-    .dots span:nth-child(4) { background: #9b5cff; }
+.video-section {
+  margin: 20px 0 45px;
+  text-align: center;
+}
 
-    .brand h1 {
-      font-size: clamp(13px, 3.6vw, 16px);
-      letter-spacing: 0.08em;
-      font-weight: 800;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
+.video-section h2 {
+  font-size: 24px;
+  font-weight: 900;
+  margin-bottom: 22px;
+  text-shadow: 0 0 15px #00cfff;
+}
 
-    .live-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      border: 1.5px solid rgba(46, 229, 122, 0.55);
-      background: rgba(14, 40, 26, 0.7);
-      color: var(--green);
-      border-radius: 999px;
-      padding: 6px 10px;
-      font-size: 12px;
-      font-weight: 800;
-      letter-spacing: 0.04em;
-      box-shadow: 0 0 16px rgba(46, 229, 122, 0.18);
-      flex-shrink: 0;
-    }
+.video-container {
+  width: 100%;
+  background: #000;
+  padding: 5px;
+  border-radius: 32px;
+  border: 3px solid #22dfff;
+  box-shadow:
+    0 0 15px #00dfff,
+    0 0 35px #087bff,
+    0 0 45px #a900ff55;
+  overflow: hidden;
+}
 
-    .pulse-dot {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: var(--green);
-      box-shadow: 0 0 8px var(--green);
-      animation: pulse 1.6s ease-in-out infinite;
-    }
+.video-container video {
+  width: 100%;
+  display: block;
+  border-radius: 26px;
+  background: #000;
+  aspect-ratio: 16 / 9;
+}
 
-    @keyframes pulse {
-      0%, 100% { transform: scale(1); opacity: 1; }
-      50% { transform: scale(1.35); opacity: 0.55; }
-    }
+/* WHATSAPP GLASS CARD */
 
-    .features {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      color: #7f8a78;
-      font-size: 12.5px;
-      padding: 2px 0 12px;
-    }
-    .features .sep { color: #3d4540; }
-    .features strong { color: #a7b3a8; font-weight: 600; }
+.app-card {
+  width: 100%;
+  padding: 20px 18px;
+  border-radius: 32px;
+  background:
+    linear-gradient(145deg,
+    rgba(62,151,237,.85),
+    rgba(13,75,151,.95),
+    rgba(7,39,99,.95));
+  border: 3px solid rgba(145,211,255,.75);
+  box-shadow:
+    0 0 20px #38aaff66,
+    0 0 45px #087bff55,
+    inset 0 0 30px rgba(160,220,255,.15);
+  backdrop-filter: blur(15px);
+}
 
-    .step {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      margin: 2px 0 10px;
-      color: #cfd6cf;
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-    }
-    .step .bar {
-      width: 28px;
-      height: 3px;
-      border-radius: 99px;
-      background: linear-gradient(90deg, var(--orange), #ffd36a);
-    }
-    .step.claim { margin-top: 2px; margin-bottom: 10px; }
-    .step.claim .bar { background: linear-gradient(90deg, var(--green), var(--cyan)); }
+/* TOP INFORMATION */
 
-    .media-card {
-      position: relative;
-      border-radius: 18px;
-      overflow: hidden;
-      background: #0b1014;
-      border: 1px solid rgba(60, 231, 216, 0.18);
-      box-shadow: 0 0 28px rgba(46, 229, 122, 0.08), 0 18px 50px rgba(0, 0, 0, 0.45);
-      aspect-ratio: 16 / 10.2;
-    }
+.app-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 22px;
+}
 
-    .media-stage {
-      width: 100%;
-      height: 100%;
-      display: grid;
-      place-items: center;
-      background:
-        radial-gradient(circle at 30% 20%, rgba(60, 231, 216, 0.08), transparent 35%),
-        radial-gradient(circle at 80% 80%, rgba(138, 92, 255, 0.12), transparent 40%),
-        linear-gradient(180deg, #152029 0%, #0a1016 100%);
-    }
-    .media-stage video {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      background: #000;
-    }
-    .media-card.playing .play,
-    .media-card.playing .preview-chip { opacity: 0; pointer-events: none; }
+/* GREEN WHATSAPP LOGO */
 
-    .play {
-      width: 68px;
-      height: 68px;
-      border-radius: 50%;
-      border: 0;
-      background: rgba(255, 255, 255, 0.94);
-      display: grid;
-      place-items: center;
-      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
-      z-index: 2;
-      transition: transform 0.2s ease;
-    }
-    .play:hover { transform: scale(1.06); }
-    .play:active { transform: scale(0.96); }
-    .play svg { margin-left: 3px; }
+.app-icon {
+  width: 82px;
+  height: 82px;
+  flex-shrink: 0;
+  border-radius: 19px;
+  background: #25D366;
+  border: 3px solid #8deaff;
+  box-shadow:
+    0 0 15px #25D366,
+    inset 0 0 15px #ffffff33;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
 
-    .corner {
-      position: absolute;
-      width: 22px;
-      height: 22px;
-      border: 2px solid rgba(60, 231, 216, 0.85);
-      z-index: 2;
-    }
-    .corner.tl { top: 10px; left: 10px; border-right: 0; border-bottom: 0; border-radius: 4px 0 0 0; }
-    .corner.br { right: 10px; bottom: 10px; border-left: 0; border-top: 0; border-radius: 0 0 4px 0; }
+.app-icon svg {
+  width: 52px;
+  height: 52px;
+}
 
-    .live-badge {
-      position: absolute;
-      top: 12px;
-      right: 12px;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background: rgba(20, 8, 10, 0.82);
-      border: 1px solid rgba(255, 61, 74, 0.7);
-      color: #fff;
-      font-size: 11px;
-      font-weight: 800;
-      letter-spacing: 0.08em;
-      padding: 5px 9px;
-      border-radius: 8px;
-      box-shadow: 0 0 14px rgba(255, 61, 74, 0.35);
-      z-index: 3;
-    }
-    .live-badge i {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: var(--red);
-      box-shadow: 0 0 8px var(--red);
-      animation: pulse 1.2s ease-in-out infinite;
-    }
+.text {
+  min-width: 0;
+  flex: 1;
+}
 
-    .preview-chip {
-      position: absolute;
-      left: 14px;
-      bottom: 12px;
-      z-index: 2;
-      font-size: 11px;
-      color: #c9d4de;
-      background: rgba(0, 0, 0, 0.45);
-      border: 1px solid rgba(255,255,255,0.08);
-      padding: 5px 8px;
-      border-radius: 8px;
-    }
+.text h2 {
+  font-size: 20px;
+  font-weight: 900;
+  line-height: 1.2;
+  margin-bottom: 6px;
+  text-shadow: 0 2px 10px #003b80;
+}
 
-    .watch-copy { text-align: center; padding: 10px 8px 4px; }
-    .watch-copy h2 {
-      font-size: clamp(22px, 6vw, 28px);
-      font-weight: 800;
-      letter-spacing: 0.04em;
-      background: linear-gradient(90deg, #ff7a1a, #ffb347 45%, #ffd27a);
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
-    }
-    .watch-copy p {
-      margin-top: 7px;
-      color: #9aa3ad;
-      font-size: 14px;
-    }
-    .claims {
-      margin-top: 8px;
-      font-size: 14px;
-      color: #8f98a3;
-    }
-    .claims b { color: var(--green); font-weight: 800; }
+.text p {
+  font-size: 12px;
+  line-height: 1.5;
+  color: #d5efff;
+  font-weight: 600;
+}
 
-    .redeem-wrap { padding: 0 0 10px; margin-top: -2px; }
-    .rainbow {
-      position: relative;
-      border-radius: 24px;
-      padding: 2.5px;
-      background: conic-gradient(from 210deg, #ff2d2d, #ff8a00, #ffe14a, #2ee57a, #00e5ff, #3b82ff, #a855ff, #ff2d2d);
-      box-shadow:
-        0 0 18px rgba(255, 60, 80, 0.18),
-        0 0 22px rgba(80, 180, 255, 0.16),
-        0 12px 28px rgba(0,0,0,0.4);
-    }
-    .rainbow::before {
-      content: "";
-      position: absolute;
-      inset: -2px;
-      border-radius: 26px;
-      background: conic-gradient(from 210deg, #ff2d2d, #ff8a00, #2ee57a, #00e5ff, #3b82ff, #a855ff, #ff2d2d);
-      filter: blur(10px);
-      opacity: 0.28;
-      z-index: -1;
-    }
-    .redeem {
-      background: #0a0a0c;
-      border-radius: 22px;
-      padding: 18px 16px 16px;
-    }
-    .redeem-top {
-      display: grid;
-      grid-template-columns: 78px 1fr;
-      gap: 14px;
-      align-items: center;
-    }
-    .icon-tile {
-      width: 78px;
-      height: 78px;
-      border-radius: 18px;
-      background: #fff;
-      display: grid;
-      place-items: center;
-      overflow: hidden;
-    }
-    .icon-tile img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
-    .redeem-meta { min-width: 0; }
-    .badges { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
-    .badge {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      height: 26px;
-      padding: 0 12px;
-      border-radius: 999px;
-      font-size: 11px;
-      font-weight: 800;
-      letter-spacing: 0.06em;
-      color: #fff;
-    }
-    .badge.new { background: #ff2d3a; }
-    .badge.premium { background: #7b4dff; }
-    .redeem h3 {
-      font-size: clamp(20px, 5.6vw, 26px);
-      line-height: 1.15;
-      font-weight: 800;
-      letter-spacing: -0.02em;
-      color: #fff;
-    }
-    .redeem .sub {
-      margin-top: 7px;
-      color: #b0b6be;
-      font-size: 15px;
-      font-weight: 500;
-    }
-    .stars {
-      margin-top: 10px;
-      color: #f5c242;
-      letter-spacing: 3px;
-      font-size: 18px;
-    }
-    .card-cta {
-      margin-top: 18px;
-      width: 100%;
-      min-height: 56px;
-      border: 0;
-      border-radius: 999px;
-      color: #fff;
-      font-size: 16px;
-      font-weight: 800;
-      letter-spacing: 0.06em;
-      text-decoration: none;
-      background: linear-gradient(180deg, #3dff8a 0%, #18d35f 52%, #0db24d 100%);
-      box-shadow:
-        0 0 0 1px rgba(90, 255, 160, 0.35),
-        0 0 18px rgba(46, 229, 122, 0.55),
-        0 0 36px rgba(22, 200, 90, 0.38),
-        0 8px 18px rgba(22, 200, 90, 0.28);
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      animation: ctaGlow 1.8s ease-in-out infinite;
-      transition: transform 0.18s ease, filter 0.18s ease;
-    }
-    .card-cta:hover { transform: scale(1.02); filter: brightness(1.08); }
-    .card-cta:active { transform: scale(0.985); }
+.stars {
+  color: #ffd52b;
+  font-size: 17px;
+  letter-spacing: 2px;
+  margin-top: 5px;
+}
 
-    @keyframes ctaGlow {
-      0%, 100% {
-        box-shadow:
-          0 0 0 1px rgba(90, 255, 160, 0.28),
-          0 0 14px rgba(46, 229, 122, 0.4),
-          0 0 28px rgba(22, 200, 90, 0.25),
-          0 8px 16px rgba(22, 200, 90, 0.22);
-      }
-      50% {
-        box-shadow:
-          0 0 0 2px rgba(160, 255, 200, 0.55),
-          0 0 24px rgba(46, 229, 122, 0.75),
-          0 0 48px rgba(22, 200, 90, 0.5),
-          0 10px 22px rgba(22, 200, 90, 0.35);
-      }
-    }
+.premium {
+  color: #d9f3ff;
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  margin-top: 4px;
+}
 
-    .comments {
-      margin-top: 4px;
-      background: #10151a;
-      border: 1px solid rgba(255,255,255,0.06);
-      border-radius: 18px;
-      padding: 14px 12px 10px;
-    }
-    .comments-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 10px;
-      margin-bottom: 10px;
-      padding: 0 4px;
-    }
-    .comments-head .left {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      font-weight: 700;
-      font-size: 14px;
-    }
-    .comments-head .left .dot {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: var(--red);
-      box-shadow: 0 0 8px var(--red);
-    }
-    .watching { color: var(--muted); font-size: 13px; }
+/* SMALL SQUARE BOXES */
 
-    .feed {
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-      min-height: 280px;
-      padding: 6px 2px 8px;
-    }
-    .row {
-      display: grid;
-      grid-template-columns: 34px 1fr;
-      gap: 10px;
-      align-items: start;
-      animation: slideIn 0.45s ease both;
-    }
-    @keyframes slideIn {
-      from { opacity: 0; transform: translateY(10px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-    .avatar {
-      width: 34px;
-      height: 34px;
-      border-radius: 50%;
-      display: grid;
-      place-items: center;
-      font-weight: 800;
-      font-size: 13px;
-      color: #fff;
-    }
-    .meta { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
-    .meta .name { font-weight: 700; font-size: 13.5px; }
-    .meta .when { color: var(--muted-2); font-size: 12px; }
-    .msg { margin-top: 2px; color: #c5ccd4; font-size: 13.5px; line-height: 1.35; }
+.features {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 9px;
+  margin: 0 auto 25px;
+  max-width: 380px;
+}
 
-    .more {
-      display: block;
-      width: 100%;
-      border: 0;
-      background: transparent;
-      color: #8b94a3;
-      font-size: 13px;
-      padding: 8px 0 4px;
-    }
+.feature {
+  min-height: 50px;
+  padding: 7px 4px;
+  border-radius: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 700;
+  color: #f2faff;
+  background: linear-gradient(145deg,#3988d0,#164c91);
+  border: 2px solid #9acfffaa;
+  box-shadow:
+    inset 0 0 12px #ffffff22,
+    0 4px 12px #002d6a55;
+}
 
-    footer {
-      text-align: center;
-      color: #6b7380;
-      font-size: 12px;
-      padding: 16px 10px 14px;
-      line-height: 1.6;
-    }
+/* JOIN NOW BUTTON */
 
-    .wa-wrap { padding: 0 0 8px; }
-    .wa {
-      width: 100%;
-      min-height: 52px;
-      border: 0;
-      border-radius: 999px;
-      background: #25d366;
-      color: #fff;
-      font-size: 16px;
-      font-weight: 800;
-      text-decoration: none;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      box-shadow: 0 10px 28px rgba(37, 211, 102, 0.22);
-      transition: transform 0.18s ease;
-    }
-    .wa:hover { transform: scale(1.01); }
-    .wa:active { transform: scale(0.985); }
+.join-btn {
+  width: 100%;
+  min-height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 50px;
+  font-size: 25px;
+  font-weight: 900;
+  color: #061d43;
+  background: linear-gradient(
+    100deg,
+    #9beaff,
+    #c4e8ff,
+    #bd8aff,
+    #db68ff
+  );
+  background-size: 200% 200%;
+  animation: buttonGlow 4s ease infinite;
+  box-shadow:
+    0 0 20px #76dfff88,
+    0 0 35px #ae70ff66;
+  transition: .3s;
+}
 
-    .toast {
-      position: fixed;
-      left: 50%;
-      bottom: calc(18px + var(--safe-bottom));
-      transform: translateX(-50%) translateY(12px);
-      background: #141a20;
-      border: 1px solid rgba(46,229,122,0.25);
-      color: #e8eef4;
-      padding: 12px 14px;
-      border-radius: 14px;
-      width: min(480px, calc(100% - 28px));
-      box-shadow: 0 18px 50px rgba(0, 0, 0, 0.45);
-      opacity: 0;
-      pointer-events: none;
-      transition: opacity 0.25s ease, transform 0.25s ease;
-      z-index: 30;
-      font-size: 13.5px;
-      line-height: 1.45;
-    }
-    .toast.show {
-      opacity: 1;
-      transform: translateX(-50%) translateY(0);
-    }
+@keyframes buttonGlow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
 
-    .modal {
-      position: fixed;
-      inset: 0;
-      background: rgba(0,0,0,0.62);
-      display: none;
-      place-items: center;
-      z-index: 40;
-      padding: 20px;
-    }
-    .modal.open { display: grid; }
-    .modal-card {
-      width: min(420px, 100%);
-      background: #12171c;
-      border: 1px solid rgba(255,255,255,0.08);
-      border-radius: 18px;
-      padding: 20px;
-      text-align: center;
-    }
-    .modal-card h3 { margin-bottom: 8px; }
-    .modal-card p { color: #9aa3ad; font-size: 14px; }
-    .modal-card button {
-      margin-top: 16px;
-      width: 100%;
-      min-height: 44px;
-      border: 0;
-      border-radius: 999px;
-      background: var(--green);
-      color: #062014;
-      font-weight: 800;
-    }
+.join-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 30px #a7dcff;
+}
 
-    @media (min-width: 768px) {
-      .page { padding-top: 22px; }
-      .media-card { aspect-ratio: 16 / 9.2; }
-    }
+.join-btn:active {
+  transform: scale(.97);
+}
 
-    @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after {
-        animation: none !important;
-        transition: none !important;
-      }
-    }
-  </style>
+/* MOBILE RESPONSIVE */
+
+@media(max-width:600px) {
+
+  header {
+    padding: 20px 10px;
+  }
+
+  header h1 {
+    font-size: 24px;
+  }
+
+  .container {
+    padding: 16px 13px;
+  }
+
+  .video-section {
+    margin-bottom: 40px;
+  }
+
+  .video-section h2 {
+    font-size: 21px;
+  }
+
+  .video-container {
+    border-radius: 28px;
+  }
+
+  .app-card {
+    padding: 20px 14px;
+    border-radius: 30px;
+  }
+
+  .app-info {
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+
+  .app-icon {
+    width: 76px;
+    height: 76px;
+    border-radius: 17px;
+  }
+
+  .app-icon svg {
+    width: 48px;
+    height: 48px;
+  }
+
+  .text h2 {
+    font-size: 18px;
+  }
+
+  .text p {
+    font-size: 11px;
+  }
+
+  .stars {
+    font-size: 16px;
+  }
+
+  .premium {
+    font-size: 9px;
+  }
+
+  .features {
+    gap: 8px;
+    margin-bottom: 22px;
+  }
+
+  .feature {
+    min-height: 46px;
+    font-size: 11px;
+    border-radius: 12px;
+  }
+
+  .join-btn {
+    min-height: 68px;
+    font-size: 23px;
+  }
+}
+
+@media(max-width:360px) {
+
+  .app-info {
+    gap: 8px;
+  }
+
+  .app-icon {
+    width: 68px;
+    height: 68px;
+  }
+
+  .app-icon svg {
+    width: 43px;
+    height: 43px;
+  }
+
+  .text h2 {
+    font-size: 16px;
+  }
+
+  .text p {
+    font-size: 10px;
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,*::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+</style>
 </head>
+
 <body>
-  <div class="page">
-    <header class="topbar">
-      <div class="brand">
-        <div class="dots" aria-hidden="true">
-          <span></span><span></span><span></span><span></span>
-        </div>
-        <h1>₹4999 REDEEM CODE</h1>
-      </div>
-      <div class="live-pill" aria-label="Simulated live counter">
-        <span class="pulse-dot" aria-hidden="true"></span>
-        <span><span id="liveCount">1,292</span> LIVE</span>
-      </div>
-    </header>
 
-    <div class="features" aria-hidden="true">
-      <span>Unlimited Codes</span>
-      <span class="sep">—</span>
-      <strong>Instant Claim</strong>
-    </div>
+<header>
+  <h1>GARENA PROXY SERVER</h1>
+</header>
 
-    <section aria-labelledby="step1">
-      <div class="step" id="step1"><span class="bar"></span> STEP 01 — WATCH</div>
+<div class="container">
 
-      <div class="media-card">
-        <div class="media-stage">
-          <video
-            id="promoVideo"
-            autoplay
-            loop
-            playsinline
-            webkit-playsinline
-            preload="auto"
-            controlslist="nodownload noplaybackrate"
-          >
-            <source src="lv_0_20260928135520.mp4" type="video/mp4">
-          </video>
-          <span class="live-badge"><i></i> LIVE</span>
-          <span class="corner tl"></span>
-          <span class="corner br"></span>
-          <button class="play" id="playBtn" type="button" aria-label="Play video">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="#111" aria-hidden="true">
-              <path d="M8 5v14l12-7z"/>
-            </svg>
-          </button>
-          <span class="preview-chip" id="timeChip">Tap to play</span>
-        </div>
-      </div>
+  <!-- VIDEO SECTION -->
 
-      <div class="watch-copy">
-        <h2>WATCH FULL VIDEO</h2>
-        <p>Complete the video to unlock your redeem code</p>
-        <div class="claims"><b id="claimsCount">4,681</b> claims in last hour</div>
-      </div>
+  <section class="video-section">
 
-      <div class="redeem-wrap">
-        <div class="rainbow">
-          <article class="redeem">
-            <div class="redeem-top">
-              <div class="icon-tile">
-                <img
-                  src="https://www.image2url.com/r2/default/files/1790583672275-f1a31aa9-b43d-4ad6-a24c-5773a44c6512.jpeg"
-                  alt="₹4999 redeem code"
-                  width="78"
-                  height="78"
-                />
-              </div>
-              <div class="redeem-meta">
-                <div class="badges">
-                  <span class="badge new">NEW</span>
-                  <span class="badge premium">PREMIUM</span>
-                </div>
-                <h3>₹4999 Redeem Code</h3>
-                <p class="sub">Redeemcode Giveaway</p>
-                <div class="stars" aria-label="5 star rating">★★★★★</div>
-              </div>
-            </div>
-            <a
-              class="card-cta"
-              href="https://terasharelink.com/s/1kqE1zUnrQcQj29DmEdfK-Q"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true">
-                <path d="M12 4v12m0 0l-5-5m5 5l5-5M5 20h14" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-              GET REDEEM CODE
-            </a>
-          </article>
-        </div>
-      </div>
-    </section>
+    <h2>WATCH FULL VIDEO</h2>
 
-    <section aria-labelledby="step2">
-      <div class="step claim" id="step2"><span class="bar"></span> STEP 02 — CLAIM</div>
+    <div class="video-container">
 
-    <section class="comments" aria-labelledby="commentsTitle">
-      <div class="comments-head">
-        <div class="left" id="commentsTitle">
-          <span class="dot"></span>
-          Live Comments
-        </div>
-        <div class="watching"><span id="watchingCount">1,521</span> watching</div>
-      </div>
-      <div class="feed" id="feed" aria-live="polite">
-        <div class="row">
-          <div class="avatar" style="background:#2f7bff">R</div>
-          <div>
-            <div class="meta"><span class="name">Roh6458</span><span class="when">just now</span></div>
-            <div class="msg">Ha bhai mil gaya ❤️‍🩹🫶</div>
-          </div>
-        </div>
-        <div class="row">
-          <div class="avatar" style="background:#1f9d6a">H</div>
-          <div>
-            <div class="meta"><span class="name">HDMohit16</span><span class="when">just now</span></div>
-            <div class="msg">Mil gaya thanks 🔥🫶</div>
-          </div>
-        </div>
-        <div class="row">
-          <div class="avatar" style="background:#7a3dff">D</div>
-          <div>
-            <div class="meta"><span class="name">DeepakIndl</span><span class="when">2s ago</span></div>
-            <div class="msg">Redeem code mil gaya yr ❤️😍</div>
-          </div>
-        </div>
-        <div class="row">
-          <div class="avatar" style="background:#d4552a">R</div>
-          <div>
-            <div class="meta"><span class="name">Rohan_Zone270</span><span class="when">3s ago</span></div>
-            <div class="msg">Mujhe to yakeen hi nahi ho raha sach me mil Gaya yr 💋😍</div>
-          </div>
-        </div>
-        <div class="row">
-          <div class="avatar" style="background:#8a3ad4">X</div>
-          <div>
-            <div class="meta"><span class="name">xKrishna387</span><span class="when">5s ago</span></div>
-            <div class="msg">Thanks Bhai 🫶</div>
-          </div>
-        </div>
-        <div class="row">
-          <div class="avatar" style="background:#3aa0c8">A</div>
-          <div>
-            <div class="meta"><span class="name">Aarav2010</span><span class="when">6s ago</span></div>
-            <div class="msg">₹4999 ka redeem code mil gaya ❤️</div>
-          </div>
-        </div>
-        <div class="row">
-          <div class="avatar" style="background:#c9a227">S</div>
-          <div>
-            <div class="meta"><span class="name">sumit6764</span><span class="when">8s ago</span></div>
-            <div class="msg">Thnx mil gaya bhai 🎁❤️</div>
-          </div>
-        </div>
-        <div class="row">
-          <div class="avatar" style="background:#e23d6d">R</div>
-          <div>
-            <div class="meta"><span class="name">ravi2694</span><span class="when">9s ago</span></div>
-            <div class="msg">Bhai Maine claim kar liya 🎁🔥</div>
-          </div>
-        </div>
-      </div>
-      <button class="more" type="button" id="moreBtn">⌄ Scroll for more</button>
-    </section>
-    </section>
-
-    <footer>
-      © 2026 — Demo Website<br />
-      Independent UI demo. Not affiliated with any store, game, brand, or payment provider.
-    </footer>
-
-    <div class="wa-wrap">
-      <a
-        class="wa"
-        href="https://whatsapp.com/channel/0029VbDR76ZA2pLF7guwa42D"
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="Join WhatsApp Channel"
+      <video
+        id="mainVideo"
+        controls
+        playsinline
+        preload="auto"
+        controlsList="nodownload noremoteplayback"
+        disablepictureinpicture
+        oncontextmenu="return false;"
+        autoplay
       >
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-          <path d="M12 3.2a8.3 8.3 0 00-7.2 12.4L4 21l5.5-.8A8.3 8.3 0 1012 3.2z" fill="#fff"/>
-          <path d="M9.2 8.7c.2-.5.3-.5.6-.5h.5c.2 0 .4.1.5.4l.7 1.7c.1.2 0 .4-.1.6l-.4.5c-.1.2 0 .4.2.6.3.4.8.9 1.3 1.2.3.2.5.2.7 0l.5-.4c.2-.1.4-.1.6 0l1.6.8c.3.1.4.3.4.5v.5c0 .3 0 .4-.5.6-1 .4-2.3.2-3.8-.8-1.6-1.1-2.7-2.7-3-4.2-.1-.6 0-1.2.2-1.6z" fill="#25d366"/>
+        <source
+          src="https://videotourl.com/videos/1796183426237-0f7a20e4-c9f9-429a-874b-7082759755b3.mp4"
+          type="video/mp4"
+        >
+        Your browser does not support video.
+      </video>
+
+    </div>
+
+  </section>
+
+
+  <!-- WHATSAPP CHANNEL CARD -->
+
+  <div class="app-card">
+
+    <div class="app-info">
+
+      <!-- WHATSAPP GREEN LOGO -->
+
+      <div class="app-icon">
+
+        <svg viewBox="0 0 32 32" fill="white">
+          <path d="M16 .5C7.45.5.5 7.38.5 15.88c0 2.7.72 5.34 2.1 7.66L.5 31.5l8.2-2.13a15.6 15.6 0 0 0 7.3 1.8h.01c8.54 0 15.49-6.88 15.49-15.38A15.27 15.27 0 0 0 16 .5zm0 27.99c-2.3 0-4.55-.62-6.52-1.8l-.47-.28-4.86 1.27 1.3-4.7-.3-.48a12.68 12.68 0 0 1-1.96-6.62C3.19 8.82 8.94 3.14 16 3.14c7.06 0 12.81 5.68 12.81 12.74 0 7.06-5.75 12.61-12.81 12.61zm7.03-9.52c-.39-.2-2.29-1.12-2.65-1.25-.36-.13-.62-.2-.88.2-.26.4-1.01 1.25-1.24 1.5-.23.27-.46.3-.85.1-.39-.2-1.64-.6-3.13-1.92-1.16-1.03-1.94-2.3-2.17-2.69-.23-.4-.02-.61.18-.81.18-.18.39-.46.58-.69.2-.23.26-.4.39-.66.13-.26.07-.49-.03-.69-.1-.2-.88-2.1-1.2-2.88-.32-.76-.64-.66-.88-.67h-.75c-.26 0-.69.1-1.05.49-.36.4-1.38 1.35-1.38 3.3s1.41 3.82 1.61 4.09c.2.26 2.77 4.2 6.72 5.88.94.4 1.67.64 2.24.82.94.3 1.79.26 2.47.16.75-.11 2.29-.92 2.62-1.81.33-.89.33-1.65.23-1.81-.1-.16-.36-.26-.75-.46z"/>
         </svg>
-        Join WhatsApp Channel
-      </a>
+
+      </div>
+
+      <!-- CHANNEL DETAILS -->
+
+      <div class="text">
+
+        <h2>WHATSAPP CHANNEL</h2>
+
+        <p>FREE PROXY SERVER PANEL</p>
+
+        <p>REDEEM CODE</p>
+
+        <div class="stars">★★★★★</div>
+
+        <div class="premium">
+          PREMIUM EXPERIENCE
+        </div>
+
+      </div>
+
     </div>
+
+
+    <!-- SMALL SQUARE FEATURES -->
+
+    <div class="features">
+
+      <div class="feature">
+        ⚡ FREE PROXY
+      </div>
+
+      <div class="feature">
+        🎮 SERVER PANEL
+      </div>
+
+      <div class="feature">
+        ✦ REDEEM CODE
+      </div>
+
+      <div class="feature">
+        📱 EASY SETUP
+      </div>
+
+    </div>
+
+
+    <!-- JOIN NOW BUTTON -->
+
+    <a
+      href="https://whatsapp.com/channel/0029VbDR76ZA2pLF7guwa42D"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="join-btn"
+    >
+      ↓ JOIN NOW
+    </a>
+
   </div>
 
-  <div class="toast" id="toast" role="status"></div>
+</div>
 
-  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-    <div class="modal-card">
-      <h3 id="modalTitle">Demo preview only</h3>
-      <p id="modalText">This page is a front-end design demo. No real redeem codes, payments, or channels are connected.</p>
-      <button type="button" id="closeModal">Got it</button>
-    </div>
-  </div>
+<script>
+  const video = document.getElementById('mainVideo');
+  if (video) {
+    video.volume = 1.0;
+    video.addEventListener('contextmenu', (event) => event.preventDefault());
+    video.addEventListener('dragstart', (event) => event.preventDefault());
 
-  <script>
-    (function () {
-      const liveEl = document.getElementById("liveCount");
-      const watchEl = document.getElementById("watchingCount");
-      const claimsEl = document.getElementById("claimsCount");
-      const feed = document.getElementById("feed");
-      const toast = document.getElementById("toast");
-      const modal = document.getElementById("modal");
-      const modalText = document.getElementById("modalText");
-
-      let live = 1292;
-      let watching = 1521;
-      let claims = 4681;
-
-      const format = (n) => n.toLocaleString("en-IN");
-      const tickNumber = (current, minDelta, maxDelta, floor) => {
-        const delta = Math.floor(Math.random() * (maxDelta - minDelta + 1)) + minDelta;
-        const dir = Math.random() > 0.35 ? 1 : -1;
-        return Math.max(floor, current + dir * delta);
-      };
-
-      const updateCounters = () => {
-        live = tickNumber(live, 1, 6, 1200);
-        watching = tickNumber(watching, 1, 8, 1400);
-        if (Math.random() > 0.45) claims += Math.floor(Math.random() * 17) + 3;
-        liveEl.textContent = format(live);
-        watchEl.textContent = format(watching);
-        claimsEl.textContent = format(claims);
-      };
-
-      const colors = ["#2f7bff", "#c9a227", "#7a3dff", "#e23d6d", "#1f9d6a", "#d4552a", "#3aa0c8", "#8a3ad4"];
-      const names = ["Roh6458", "HDMohit16", "DeepakIndl", "Rohan_Zone270", "xKrishna387", "Aarav2010", "sumit6764", "ravi2694"];
-      const comments = [
-        "Ha bhai mil gaya ❤️‍🩹🫶",
-        "Mil gaya thanks 🔥🫶",
-        "Redeem code mil gaya yr ❤️😍",
-        "Mujhe to yakeen hi nahi ho raha sach me mil Gaya yr 💋😍",
-        "Thanks Bhai 🫶",
-        "₹4999 ka redeem code mil gaya ❤️",
-        "Thnx mil gaya bhai 🎁❤️",
-        "Bhai Maine claim kar liya 🎁🔥"
-      ];
-
-      const renderRow = (item, animate) => {
-        const row = document.createElement("div");
-        row.className = "row";
-        if (!animate) row.style.animation = "none";
-        const color = colors[item.name.charCodeAt(0) % colors.length];
-        row.innerHTML = `
-          <div class="avatar" style="background:${color}">${item.name.charAt(0).toUpperCase()}</div>
-          <div>
-            <div class="meta">
-              <span class="name">${item.name}</span>
-              <span class="when">${item.when}</span>
-            </div>
-            <div class="msg">${item.text}</div>
-          </div>
-        `;
-        return row;
-      };
-
-      let commentIndex = 0;
-      const addComment = () => {
-        const text = comments[commentIndex % comments.length];
-        const name = names[(commentIndex + 3) % names.length];
-        commentIndex += 1;
-        const row = renderRow({ name, when: "just now", text }, true);
-        feed.prepend(row);
-        while (feed.children.length > 8) feed.removeChild(feed.lastChild);
-      };
-
-      const showToast = (msg) => {
-        toast.textContent = msg;
-        toast.classList.add("show");
-        clearTimeout(showToast.t);
-        showToast.t = setTimeout(() => toast.classList.remove("show"), 2800);
-      };
-
-      const video = document.getElementById("promoVideo");
-      const card = document.querySelector(".media-card");
-      const timeChip = document.getElementById("timeChip");
-      const formatTime = (s) => {
-        if (!isFinite(s)) return "0:00";
-        const m = Math.floor(s / 60);
-        const sec = Math.floor(s % 60).toString().padStart(2, "0");
-        return m + ":" + sec;
-      };
-      const syncTime = () => {
-        timeChip.textContent = formatTime(video.currentTime || 0) + " / " + formatTime(video.duration || 0);
-      };
-
-      const playWithSound = () => {
-        video.muted = false;
-        video.defaultMuted = false;
-        video.volume = 1;
-        return video.play();
-      };
-
-      const startVideo = () => {
-        video.muted = false;
-        video.defaultMuted = false;
-        video.volume = 1;
-        playWithSound().then(() => {
-          card.classList.add("playing");
-        }).catch(() => {
-          // Browsers block autoplay with sound until the user taps.
-          // Never fall back to muted playback.
-          card.classList.remove("playing");
-          timeChip.textContent = "Tap to play with sound";
-        });
-      };
-
-      video.addEventListener("timeupdate", syncTime);
-      video.addEventListener("loadedmetadata", syncTime);
-      video.addEventListener("playing", () => card.classList.add("playing"));
-      video.addEventListener("play", () => card.classList.add("playing"));
-      video.addEventListener("pause", () => {
-        if (video.currentTime < 0.2) card.classList.remove("playing");
+    let playAttempted = false;
+    const attemptPlay = () => {
+      if (playAttempted) return;
+      playAttempted = true;
+      video.play().catch(() => {
+        document.addEventListener('click', function playOnClick() {
+          video.play();
+          document.removeEventListener('click', playOnClick);
+        }, { once: true });
       });
-      video.addEventListener("error", () => {
-        showToast("Video file nahi mili. lv_0_20260928135520.mp4 ko index.html ke saath same folder me rakho.");
-      });
+    };
 
-      startVideo();
-      video.addEventListener("canplay", startVideo, { once: true });
-      video.addEventListener("loadeddata", startVideo, { once: true });
+    if (video.readyState >= 3) attemptPlay();
+    else video.addEventListener('canplay', attemptPlay, { once: true });
+  }
 
-      const unlockSound = () => {
-        playWithSound().catch(() => {});
-      };
-      ["pointerdown", "touchstart", "click", "keydown"].forEach((evt) => {
-        document.addEventListener(evt, unlockSound, { once: true, passive: true });
-      });
+  // Tap anywhere on screen to play/clear video (like second code)
+  document.addEventListener('click', () => {
+    if (video && video.paused) {
+      video.play().catch(() => {});
+    }
+  });
+</script>
 
-      document.getElementById("playBtn").addEventListener("click", (e) => {
-        e.preventDefault();
-        startVideo();
-      });
-
-      document.getElementById("moreBtn").addEventListener("click", addComment);
-
-      setInterval(updateCounters, 2200);
-      setInterval(addComment, 3800);
-    })();
-  </script>
 </body>
 </html>
